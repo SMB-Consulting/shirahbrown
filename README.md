@@ -31,7 +31,6 @@ Point the apex + www to GitHub Pages:
 - **A** records for `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
 - **AAAA** (optional) `@` → `2606:50c0:8000::153`, `...8001::153`, `...8002::153`, `...8003::153`
 - **CNAME** `www` → `<you>.github.io`
-- Redirect `shirahmariebrown.com` → `shirahbrown.com`
 
 ## Notes / TODO
 - About-section portrait: `assets/shirah-m-brown-portrait.jpg`.
